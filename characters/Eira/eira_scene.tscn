@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://cpv3cybfmprvy"]
+
+[ext_resource type="Script" uid="uid://8gw02u0p3ecj" path="res://characters/Eira/eira_script.gd" id="1_6pjmi"]
+[ext_resource type="Texture2D" uid="uid://djvc7w4tfidfh" path="res://characters/Eira/sprites/idle.png" id="1_nm5rg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2eij1"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(0, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dbjg"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(46, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0iue"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(92, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scfiw"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(138, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejjw1"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(184, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqsv1"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(230, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emuea"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(276, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n2xab"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(322, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5iejn"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(368, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2cad7"]
+atlas = ExtResource("1_nm5rg")
+region = Rect2(414, 0, 46, 55)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l7je4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2eij1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dbjg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0iue")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scfiw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejjw1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqsv1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emuea")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n2xab")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5iejn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2cad7")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jcutw"]
+radius = 0.07324219
+height = 0.3581009
+
+[node name="player" type="CharacterBody3D" unique_id=389381268]
+script = ExtResource("1_6pjmi")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=372124411]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.27721104, 0)
+pixel_size = 0.04
+shaded = true
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_l7je4")
+autoplay = "default"
+frame_progress = 0.5989765
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=732655541]
+transform = Transform3D(-8.581413, 0, -5.8329817e-08, 0, 6.527868, 0, 7.50211e-07, 0, -0.66721535, 0.118397005, 0.11987698, 0)
+shape = SubResource("CapsuleShape3D_jcutw")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1957488751]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 2.325, 0, 1, 0, -4.371139e-08, 0.027118444, 0.6170976, 0.515)
+light_color = Color(0.8785925, 0.5228914, 5.7756904e-07, 1)
+light_energy = 3.535
+shadow_enabled = true
+spot_range = 12.371
+spot_attenuation = 0.01
+spot_angle = 28.14
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=582612828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6470419, 0.5096316, 0.42)
+light_color = Color(0.8785925, 0.5228914, 5.7756904e-07, 1)
+light_energy = 0.05
+omni_range = 1.135

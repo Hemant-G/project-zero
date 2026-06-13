@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://b007b1qyrwq7y"]
+
+[ext_resource type="Material" uid="uid://bs5axv8ck2iem" path="res://assets/materials/building_floor.tres" id="1_ucx3w"]
+[ext_resource type="Material" uid="uid://wsayvq7dix14" path="res://assets/materials/building_door.tres" id="2_0k6st"]
+[ext_resource type="Script" uid="uid://cb5w52yquonci" path="res://world/level_00/areas/light_flicker.gd" id="3_0k6st"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xrlkl"]
+albedo_color = Color(0.90857655, 0.9002323, 1, 1)
+
+[node name="Node3D" type="Node3D" unique_id=1869535148]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="floor" type="CSGBox3D" parent="." unique_id=327106474]
+transform = Transform3D(23.372993, 0, 0, 0, -0.22848009, 0, 0, 0, 31.746004, 23.372993, 0, 103.17453)
+use_collision = true
+size = Vector3(5, 1, 16)
+material = ExtResource("1_ucx3w")
+
+[node name="ceiling" type="CSGBox3D" parent="." unique_id=913507012]
+transform = Transform3D(23.372993, 0, 0, 0, -0.22848009, 0, 0, 0, 31.746004, 0, 19.594, 0)
+use_collision = true
+size = Vector3(2, 4, 6)
+material = ExtResource("1_ucx3w")
+
+[node name="sidewall1" type="CSGBox3D" parent="." unique_id=1861877917]
+transform = Transform3D(-1.021666e-06, 0.22848012, 0, 23.372993, 9.9871835e-09, 0, 0, 0, 31.746004, -23.076935, 8.594, 0)
+use_collision = true
+size = Vector3(1, 4, 6)
+
+[node name="sidewall2" type="CSGBox3D" parent="." unique_id=104285344]
+transform = Transform3D(-1.021666e-06, 0.22848012, 0, 23.372993, 9.9871835e-09, 0, 0, 0, 31.746004, 23.076916, 8.594, 0)
+use_collision = true
+size = Vector3(1, 4, 6)
+material = SubResource("StandardMaterial3D_xrlkl")
+
+[node name="door" type="CSGBox3D" parent="sidewall2" unique_id=318197446]
+transform = Transform3D(0.48599997, 2.3439141e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, -1.84154)
+material = ExtResource("2_0k6st")
+
+[node name="door2" type="CSGBox3D" parent="sidewall2" unique_id=1192266640]
+transform = Transform3D(0.48599997, 2.3439141e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, -0.9207698)
+material = ExtResource("2_0k6st")
+
+[node name="door3" type="CSGBox3D" parent="sidewall2" unique_id=136690527]
+transform = Transform3D(0.48599997, 2.3439141e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 0.09692335)
+material = ExtResource("2_0k6st")
+
+[node name="door4" type="CSGBox3D" parent="sidewall2" unique_id=1264921014]
+transform = Transform3D(0.48599997, 2.3439141e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 1.0176933)
+material = ExtResource("2_0k6st")
+
+[node name="door5" type="CSGBox3D" parent="sidewall2" unique_id=1329281984]
+transform = Transform3D(0.48599997, 2.3439141e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 2.0353866)
+operation = 2
+material = ExtResource("2_0k6st")
+
+[node name="ceiling2" type="CSGBox3D" parent="." unique_id=1890321161]
+transform = Transform3D(23.372993, 0, 0, 0, -0.22848009, 0, 0, 0, 31.746004, 0, 19.594, 189.23083)
+use_collision = true
+size = Vector3(2, 4, 6)
+material = ExtResource("1_ucx3w")
+
+[node name="sidewall3" type="CSGBox3D" parent="." unique_id=900891380]
+transform = Transform3D(-1.021666e-06, 0.22848012, 0, 23.372993, 9.9871835e-09, 0, 0, 0, 31.746004, -23.076935, 8.594, 189.23082)
+use_collision = true
+size = Vector3(1, 4, 6)
+
+[node name="sidewall4" type="CSGBox3D" parent="." unique_id=2066051142]
+transform = Transform3D(-1.021666e-06, 0.22848012, 0, 23.372993, 9.9871835e-09, 0, 0, 0, 31.746004, 23.076916, 8.594, 189.23083)
+use_collision = true
+size = Vector3(1, 4, 6)
+material = SubResource("StandardMaterial3D_xrlkl")
+
+[node name="door" type="CSGBox3D" parent="sidewall4" unique_id=1648847408]
+transform = Transform3D(0.48599997, 2.5313973e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, -1.84154)
+material = ExtResource("2_0k6st")
+
+[node name="door2" type="CSGBox3D" parent="sidewall4" unique_id=534971402]
+transform = Transform3D(0.48599997, 2.5313973e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, -0.9207698)
+material = ExtResource("2_0k6st")
+
+[node name="door6" type="CSGBox3D" parent="sidewall4" unique_id=818989800]
+transform = Transform3D(0.48599997, 2.5313529e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899997, -0.16044173, 0, -2.810771)
+material = ExtResource("2_0k6st")
+
+[node name="door3" type="CSGBox3D" parent="sidewall4" unique_id=1565212057]
+transform = Transform3D(0.48599997, 2.5313973e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 0.09692335)
+operation = 2
+material = ExtResource("2_0k6st")
+
+[node name="door4" type="CSGBox3D" parent="sidewall4" unique_id=680102989]
+transform = Transform3D(0.48599997, 2.5313973e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 1.0176933)
+material = ExtResource("2_0k6st")
+
+[node name="door5" type="CSGBox3D" parent="sidewall4" unique_id=255390432]
+transform = Transform3D(0.48599997, 2.5313973e-11, 0, -1.1368684e-12, 10.02, 0, 0, 0, 0.22899999, -0.16044173, 0, 2.0353866)
+material = ExtResource("2_0k6st")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1159375125]
+transform = Transform3D(31.913408, 0, 0, 0, 5.625, 0, 0, 0, 1.7250007, 22.637062, 8.594, 284.61536)
+size = Vector3(3, 4, 1)
+
+[node name="ceiling3" type="CSGBox3D" parent="." unique_id=1858708802]
+transform = Transform3D(23.373013, 0, -5.4840416e-06, 0, -0.22848009, 0, 2.0433329e-06, 0, 62.730125, 46.419106, 19.594, 95.89752)
+use_collision = true
+size = Vector3(2, 4, 6)
+material = ExtResource("1_ucx3w")
+
+[node name="sidewall5" type="CSGBox3D" parent="." unique_id=482724841]
+transform = Transform3D(-1.0216664e-06, -0.22848012, -1.03149877e-13, -23.373003, 9.9871835e-09, 5.48404e-06, 2.0433329e-06, 0, 62.730125, 69.49607, 8.594, 95.89752)
+use_collision = true
+size = Vector3(1, 4, 6)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1847511416]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.559704, 8.594, -93.333206)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1386179238]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.55971, 8.594, -33.333214)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1553115464]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.55971, 8.594, 132.82066)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=1046527817]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.55971, 8.594, 78.9745)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=69006245]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.55971, 8.594, 246.66684)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=1930816765]
+transform = Transform3D(-24.08687, 0, 1.5080435e-07, 0, 5.6249995, 0, -2.1057406e-06, 0, -1.7250007, 47.55971, 8.594, 205.12836)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=850097952]
+transform = Transform3D(22.939873, 0, 0, 0, 5.625, 0, 0, 0, 1.7250007, 0.3978847, 8.594, -95.384735)
+size = Vector3(2, 4, 1)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D2" unique_id=1018974139]
+transform = Transform3D(0.5433751, 0, 0, 0, 0.62789994, 0, 0, 0, 1.9550004, 0, -0.22222221, -1.1444092e-05)
+operation = 2
+size = Vector3(2, 4, 1)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=390208699]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 4.000004, 18.75, 192.30785)
+light_color = Color(1, 0.13, 0.13, 1)
+light_energy = 2.685
+shadow_enabled = true
+omni_range = 69.74
+script = ExtResource("3_0k6st")
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1897276972]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 61.53848, 18.75, 170.76938)
+light_color = Color(0.8183898, 0.42705885, 3.85046e-07, 1)
+light_energy = 4.168
+omni_range = 18.673
+script = ExtResource("3_0k6st")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="OmniLight3D2" unique_id=216500156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -1, -30)
+light_color = Color(0.92443013, 0.52544135, 0, 1)
+light_energy = 2.743
+shadow_enabled = true
+omni_range = 50.167
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="OmniLight3D2" unique_id=1120567280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -1, -66)
+light_color = Color(0, 0.28333348, 0.85, 1)
+light_energy = 3.145
+shadow_enabled = true
+omni_range = 146.346
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="OmniLight3D2" unique_id=888929996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -2, -96)
+light_color = Color(0.9718221, 0.48243558, 0.13821226, 1)
+light_energy = 2.535
+shadow_enabled = true
+omni_range = 30.607
+omni_attenuation = 0.406
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="OmniLight3D2" unique_id=1677663774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, -1, 49)
+light_color = Color(1, 0.79853314, 0.56839305, 1)
+shadow_enabled = true
+omni_range = 18.674

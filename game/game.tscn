@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dkkgx166qvkik"]
+
+[ext_resource type="PackedScene" uid="uid://cpv3cybfmprvy" path="res://characters/Eira/eira_scene.tscn" id="1_l1rk1"]
+[ext_resource type="PackedScene" uid="uid://b007b1qyrwq7y" path="res://world/level_00/areas/abandoned_building.tscn" id="2_vasa2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_vasa2"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_h7iqs"]
+sky_material = SubResource("ProceduralSkyMaterial_vasa2")
+
+[sub_resource type="Environment" id="Environment_4fuuu"]
+background_mode = 1
+sky = SubResource("Sky_h7iqs")
+tonemap_mode = 2
+glow_enabled = true
+fog_light_energy = 0.51
+volumetric_fog_density = 0.0191
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_l1rk1"]
+
+[node name="game" type="Node3D" unique_id=1048575829]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=344256948]
+environment = SubResource("Environment_4fuuu")
+
+[node name="player" parent="." unique_id=389381268 instance=ExtResource("1_l1rk1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2787752, -5.51453)
+
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=1232994314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6401362, 1.7806258, 6.582978)
+fov = 74.7
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=151439748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15863478, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=153205427]
+shape = SubResource("WorldBoundaryShape3D_l1rk1")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=176714540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, -1, -3.851498, 1.9855065, 1.1934549)
+light_color = Color(0.99999994, 0.73422563, 0.39323503, 1)
+distance_fade_enabled = true
+distance_fade_begin = 2.07
+distance_fade_length = 3.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=2111569271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, -1, 2.9180374, 1.9855065, 1.2952454)
+light_color = Color(0.99999994, 0.73422563, 0.39323503, 1)
+distance_fade_enabled = true
+distance_fade_begin = 2.07
+distance_fade_length = 3.0
+
+[node name="Node3D" parent="." unique_id=1869535148 instance=ExtResource("2_vasa2")]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, 0, 0, 0)
